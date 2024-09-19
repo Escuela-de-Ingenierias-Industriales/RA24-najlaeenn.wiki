@@ -25,7 +25,7 @@
 
 [Proyecto Arduino. (n.d.). Arduino Mega 2560: Características y especificaciones.](https://proyectoarduino.com/arduino-mega-2560/)
 
-Arduino. (2024). [Product Reference Manual].
+[Arduino. (2024). [Product Reference Manual].Arduino.](https://www.mendeley.com/reference-manager/library/all-references)
 
 [Proyectos con Arduino. (n.d.). Arduino Mega 2560.](https://proyectosconarduino.com/placas/arduino-mega-2560/)
 
