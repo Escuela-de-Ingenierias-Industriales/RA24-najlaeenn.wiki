@@ -22,7 +22,10 @@
 
 ## Bibliografía
 [Electronics Lovers. (2018, julio 21). Interfacing of Arduino Mega2560 with MATLAB for beginners](https://electronicslovers.com/2018/07/interfacing-of-arduino-mega2560-with-matlab-for-beginners.html)
+
 [Proyecto Arduino. (n.d.). Arduino Mega 2560: Características y especificaciones.](https://proyectoarduino.com/arduino-mega-2560/)
+
 Arduino. (2024). [Product Reference Manual].
+
 [Proyectos con Arduino. (n.d.). Arduino Mega 2560.](https://proyectosconarduino.com/placas/arduino-mega-2560/)
 
