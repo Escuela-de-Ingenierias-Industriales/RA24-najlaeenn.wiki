@@ -15,9 +15,9 @@
 
 8. Ventaja de programar Arduino con Matlab: MATLAB facilita la creación de una interfaz sencilla, permitiendo no solo el análisis y procesamiento de los datos de sensores de manera eficiente, sino también el desarrollo de algoritmos que pueden ejecutarse de forma autónoma en Arduino.
 
-9.Compatibilidad: la placa es compatible con casi todos los shields diseñado para otros modelos como el Arduino Duemilanove o Dicemila, lo que amplía su versatilidad. Se puede alimentar fácilmente conectándola a un ordenador a través del cable USB o utilizando un AC-DC o una batería.
+9. Compatibilidad: la placa es compatible con casi todos los shields diseñado para otros modelos como el Arduino Duemilanove o Dicemila, lo que amplía su versatilidad. Se puede alimentar fácilmente conectándola a un ordenador a través del cable USB o utilizando un AC-DC o una batería.
 
-10.Ventajas de Arduino Mega 2560: Es una excelente opción para proyectos que requieren manejar un gran número de dispositivos o sensores. Su versatilidad, múltiples puertos y capacidades hacen que sea ideal ya que brinda un soporte completo para el microcontrolador que incluye la placa.
+10. Ventajas de Arduino Mega 2560: Es una excelente opción para proyectos que requieren manejar un gran número de dispositivos o sensores. Su versatilidad, múltiples puertos y capacidades hacen que sea ideal ya que brinda un soporte completo para el microcontrolador que incluye la placa.
 
 
 ## Bibliografía
