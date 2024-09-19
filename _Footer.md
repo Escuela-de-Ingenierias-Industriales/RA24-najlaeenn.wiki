@@ -1,11 +1,11 @@
 # Estudio del Arduino Mega 2560
-1.Características principales: Se trata de una placa de desarrollo para aplicaciones extensas basada en un microcontrolador ATmega2560 con una frecuencia de reloj de 16 MHz.
+1. Características principales: Se trata de una placa de desarrollo para aplicaciones extensas basada en un microcontrolador ATmega2560 con una frecuencia de reloj de 16 MHz.
 
-2.Especificaciones técnicas: Consta de 54 pines digitales de entrada/salida, los cuales 14 pueden usarse como salidas PWM. Tiene 16 entradas analógicas para la lectura de sensores, y 4 UARTs (puertos serie por hardware). También esta equipada con una conexión USB, un conector de alimentación, un cabezal ICSP (In-Circuit Serial Programming) y un botón de reinicio para mayor comodidad en su uso y programación.
+2. Especificaciones técnicas: Consta de 54 pines digitales de entrada/salida, los cuales 14 pueden usarse como salidas PWM. Tiene 16 entradas analógicas para la lectura de sensores, y 4 UARTs (puertos serie por hardware). También esta equipada con una conexión USB, un conector de alimentación, un cabezal ICSP (In-Circuit Serial Programming) y un botón de reinicio para mayor comodidad en su uso y programación.
 
-3.Microcontrolador Atmel Atmega2560: Está fabricado con tecnología CMOS de 8 bits y baja potencia, basado en la arquitectura RISC mejorada de AVR.
+3. Microcontrolador Atmel Atmega2560: Está fabricado con tecnología CMOS de 8 bits y baja potencia, basado en la arquitectura RISC mejorada de AVR.
 
-4.Memoria: La placa Arduino Mega 2560 tiene una capacidad de 256 KB de memoria flash para almacenar el código de programa de los sketches, de los cuales 8 KB se utilizan para el gestor de arranque, 8KB de SRAM y 4 KB EEPROM.
+4. Memoria: La placa Arduino Mega 2560 tiene una capacidad de 256 KB de memoria flash para almacenar el código de programa de los sketches, de los cuales 8 KB se utilizan para el gestor de arranque, 8KB de SRAM y 4 KB EEPROM.
 
 5. Tensión de alimentación: La placa puede funcionar con una fuente de alimentación que varíe entre 6 y 20 V. Sin embargo, si se suministran menos de 7 V, el pin de 5 V podría entregar un voltaje inferior al mínimo requerido para el funcionamiento estable, lo que podría provocar inestabilidad en la placa. Si se utilizan 12 V, el regulador de voltaje corre el riego de sobrecalentarse y dañar la placa. Por esta razón el rango de voltaje recomendado es entre 7V y 12V.
 
